@@ -1,0 +1,9 @@
+pageObjects\RegisterPage.class
+pageObjects\LoginPage.class
+pageObjects\BasePage.class
+testRunner\TestRunner.class
+utilities\DataReader$1.class
+pageObjects\HomePage.class
+stepDefinitions\Steps.class
+pageObjects\MyAccountPage.class
+utilities\DataReader.class
